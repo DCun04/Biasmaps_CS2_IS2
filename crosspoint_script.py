@@ -179,16 +179,6 @@ for i,files in enumerate(CS_files_list):
 
     nn_dfs.append(nn_df)
 
-
-
-#Parallel(n_jobs=ncells)(delayed(nn_search)(current_i=i,
-#                                           stop_index=stop_index,
-#                                           file_directory=split_beam_outdir,
-#                                           filename_list=is2_split_beam_files, 
-#                                           nn_dfs=nn_dfs,files=files) for i,files in enumerate(CS_files_list))
-
-
-#concatenate dataframes
 nn_df=pd.concat(nn_dfs)
 
 nn_df['t_CS']=pd.to_datetime(nn_df['t_CS'],unit='s',origin='2000-01-01')
