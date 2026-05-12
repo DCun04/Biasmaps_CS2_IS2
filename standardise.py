@@ -186,8 +186,4 @@ sigma_fit=np.array([sigma(df_no_outliers['slope'])[1], sigma(df_no_outliers['slo
 np.savetxt(f'{season}_mean_dh.in', mean_dh_fit, delimiter=',')
 np.savetxt(f'{season}_sigma.in', sigma_fit, delimiter=',')
 
-#df_no_outliers['dh_stand']=(df_no_outliers['dh']-mean_dh(df_no_outliers['slope'])[0])/sigma(df_no_outliers['slope'])[0]
-
-
-#df_no_outliers.to_csv(f"./standardised_csvs/{season}standardised.csv",index='False')
 
